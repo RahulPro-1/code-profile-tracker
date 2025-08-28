@@ -1,4 +1,4 @@
-# 🚀 CodeTrack – Smart Problem-Solving Tracker & Analyzer
+<img width="1713" height="738" alt="image" src="https://github.com/user-attachments/assets/e2fab104-439d-4cca-bc3a-2e97d93bd555" /># 🚀 CodeTrack – Smart Problem-Solving Tracker & Analyzer
 
 **CodeTrack** is a full-stack MERN application designed to help programmers track, analyze, and gain insights into their problem-solving journey across platforms like Codeforces and more. It integrates machine learning to predict the expected difficulty and solve time for each added problem, helping users better understand and optimize their practice.
 
@@ -36,7 +36,8 @@
   - View insightful charts and summaries of problems solved.
   - Track time spent and identify strengths/weaknesses by topic or difficulty.
 
-![image](https://github.com/user-attachments/assets/e3eeff64-e735-4718-8297-860f76a70f52)
+<img width="1713" height="738" alt="image" src="https://github.com/user-attachments/assets/bf293474-5cb7-48d9-84a3-c2a7a3fa48cc" />
+
 
 - 💻 **Responsive Design**
   - Built with Tailwind CSS for a clean and mobile-friendly interface.
